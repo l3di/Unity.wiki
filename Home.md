@@ -29,8 +29,8 @@ f. Appuyez sur **Create license request** et sauvegardé le fichier sur votre di
 
 g. Allez sur le site de Unity dont le lien est indique en 2e étape sur le visuel ([https://license.unity3d.com/manual](https://license.unity3d.com/manual))
 
-h. Uploadez votre fichier sauvegardé sur votre disque et appuyez sur Next
+h. Uploadez votre fichier sauvegardé sur votre disque (_Unity_lic.alf_) et appuyez sur Next
 
-i. Téléchargez le fichier de licence qu'il vous a généré
+i. Téléchargez le fichier de licence qu'il vous a généré (_Unity_v2017.x.ulf_)
 
 j. Dans le 3e étape, indiquez au hub ou trouver la licence et appuyez sur **Activate**
