@@ -11,7 +11,8 @@ Installez l'application Unity à l'aide de son installateur offline (`UnitySetup
 ## 3. Préparer le HUB de Unity
 a. Installez le hub de Unity à l'aide de son installateur offline (`UnityHubSetupBeta.exe`)
 
-b. Indiquer au Hub ou il peut trouver la version de Unity que vous avez installé manuellement
+b. Indiquer au Hub où il peut trouver la version de Unity que vous avez installé manuellement
+
 
 ## 4. Obtenir votre licence
 a. Supprimer la licence existante (`Unity_lic.ulf`) dans le dossier `C:\ProgramData\Unity\`
