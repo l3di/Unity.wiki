@@ -8,8 +8,29 @@ Copiez le dossier `\\192.168.6.5\data$\Commun\2. [Logiciels]\Unity_2020.3.22\` s
 ## 2. Installer Unity 2020.3.22
 Installez l'application Unity à l'aide de son installateur offline (`UnitySetup64-2020.3.22f1.exe`) copié sur votre poste.
 
-## 3. Installer/Mettre à jour le HUB de Unity
-Installez le hub de Unity à l'aide de son installateur offline (`UnityHubSetupBeta.exe`)
+## 3. Préparer le HUB de Unity
+a. Installez le hub de Unity à l'aide de son installateur offline (`UnityHubSetupBeta.exe`)
 
-## 4. Mettre en place votre licence
+b. Indiquer au Hub ou il peut trouver la version de Unity que vous avez installé manuellement
+
+## 4. Obtenir votre licence
 a. Supprimer la licence existante (`Unity_lic.ulf`) dans le dossier `C:\ProgramData\Unity\`
+Attention, **ProgramData est un dossier caché**, il faudra donc manuellement taper l'adresse dans la barre d'adresse de l'explorateur de fichiers.
+
+b. Retouner dans le hub de Unity et cliquez sur l'écrou (=Paramètres)
+
+c. Dans le menu de droite choisissez `License`
+
+d. Appuyez sur le bouton bleu **Add**, en haut à droite
+
+e. Appuyez sur **Activate with license request**
+
+f. Appuyez sur **Create license request** et sauvegardé le fichier sur votre disque
+
+g. Allez sur le site de Unity dont le lien est indique en 2e étape sur le visuel ([https://license.unity3d.com/manual](https://license.unity3d.com/manual))
+
+h. Uploadez votre fichier sauvegardé sur votre disque et appuyez sur Next
+
+i. Téléchargez le fichier de licence qu'il vous a généré
+
+j. Dans le 3e étape, indiquez au hub ou trouver la licence et appuyez sur **Activate**
