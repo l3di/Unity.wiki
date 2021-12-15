@@ -19,7 +19,7 @@ b. Identifiez vous.
 - Après authentification, le navigateur vous demandera si il peut rebasculer sur le hub, acceptez
 
 c. Passez l'écran d'intro si vous en avez un<br>
-**NE PAS LANCER D'INSTALLATION PAR LE HUB.**
+**NE PAS LANCER D'INSTALLATION PAR LE HUB.**<br>
 Si le hub vous le propose, faites SKIP
 
 d. Référencer notre installation manuelle de Unity dans le hub
